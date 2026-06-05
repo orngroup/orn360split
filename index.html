@@ -553,6 +553,7 @@ body{background:#0D1B2A;min-height:100vh;padding:24px 20px 48px;font-family:'Plu
             <span style="font-size:8.5px;font-weight:700;padding:3px 10px;border-radius:99px;background:#B45309;color:#fff">Kirk Demeter &#8212; CEO USA</span>
             <span style="font-size:8.5px;font-weight:700;padding:3px 10px;border-radius:99px;background:#065F46;color:#fff">Adonis Iliopoulos &#8212; Transport</span>
             <span style="font-size:8.5px;font-weight:700;padding:3px 10px;border-radius:99px;background:#92400E;color:#fff">Kerryn Collins &#8594; via Ajay</span>
+            <span style="font-size:8.5px;font-weight:700;padding:3px 10px;border-radius:99px;background:#D97706;color:#fff">&#11088; Alia Taub &#8212; CTO (Proposed)</span>
           </div>
         </div>
         <div style="background:rgba(255,255,255,.07);padding:8px 16px;font-size:8px;color:rgba(255,255,255,.6)">UK &#183; Europe &#183; DMC &#183; Transport &#183; USA Operations</div>
@@ -1708,14 +1709,108 @@ body{background:#0D1B2A;min-height:100vh;padding:24px 20px 48px;color:#1a1a1a}
     </div>
     <div class="vline" style="height:18px"></div>
 
-    <!-- AJAY KAWA — same card style, yellow accent -->
-    <div class="dmc-card" onclick="comm_open360('ajay')" style="min-width:340px;border-top:4px solid var(--yel);background:#111;border:2px solid var(--yel)">
-      <div class="dmc-office-label" style="color:var(--yel)">ORN UK · 17 Hanover Square, London</div>
-      <div class="dmc-location" style="color:#fff;font-size:20px">Ajay Kawa</div>
-      <div class="dmc-divider" style="background:rgba(255,255,255,.15)"></div>
-      <div class="dmc-manager-label" style="color:rgba(255,255,255,.5)">Chief Commercial Officer</div>
-      <div class="dmc-loc" style="color:rgba(255,255,255,.5)">🔑 Contract Authority · All Commercial Sign-Off</div>
-      <div class="dmc-click" style="color:rgba(245,194,0,.6)">Click to view CCO profile ↗</div>
+    <!-- AJAY + ALIA — side by side, both report to Raj -->
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;width:95%">
+
+      <!-- AJAY KAWA -->
+      <div class="dmc-card" onclick="comm_open360('ajay')" style="border-top:4px solid var(--yel);background:#111;border:2px solid var(--yel)">
+        <div class="dmc-office-label" style="color:var(--yel)">ORN UK · 17 Hanover Square, London</div>
+        <div class="dmc-location" style="color:#fff;font-size:20px">Ajay Kawa</div>
+        <div class="dmc-divider" style="background:rgba(255,255,255,.15)"></div>
+        <div class="dmc-manager-label" style="color:rgba(255,255,255,.5)">Chief Commercial Officer</div>
+        <div class="dmc-loc" style="color:rgba(255,255,255,.5)">🔑 Contract Authority · All Commercial Sign-Off</div>
+        <div class="dmc-click" style="color:rgba(245,194,0,.6)">Click to view CCO profile ↗</div>
+      </div>
+
+      <!-- ALIA TAUB — PROPOSED -->
+      <div style="border:2px dashed #D97706;border-radius:10px;padding:16px;background:linear-gradient(135deg,#FFFBEB,#FEF3C7);position:relative;cursor:pointer" onclick="document.getElementById('aliaPropModal').style.display='flex'">
+        <div style="position:absolute;top:-10px;left:50%;transform:translateX(-50%);background:#D97706;color:#fff;font-size:8px;font-weight:800;padding:2px 12px;border-radius:99px;text-transform:uppercase;letter-spacing:.08em;white-space:nowrap">⭐ Proposed — For Raj to Review</div>
+        <div style="font-size:8.5px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:#92400E;margin-bottom:5px;margin-top:4px">ORN UK · Proposed New Role</div>
+        <div style="font-size:20px;font-weight:800;color:#1a1a1a;margin-bottom:2px">Alia Taub</div>
+        <div style="height:1px;background:#D97706;margin:8px 0;opacity:.3"></div>
+        <div style="font-size:10px;font-weight:700;color:#92400E;margin-bottom:4px">Chief Training Officer</div>
+        <div style="font-size:9px;color:#78350F;line-height:1.5;margin-bottom:8px">Leadership &amp; Management Training · Skyjet Transition &amp; Growth · ORN Travel Academy (Proposed)</div>
+        <div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:8px">
+          <span style="font-size:7.5px;font-weight:700;padding:2px 7px;border-radius:99px;background:#FDE68A;color:#78350F">Management Training</span>
+          <span style="font-size:7.5px;font-weight:700;padding:2px 7px;border-radius:99px;background:#FDE68A;color:#78350F">Skyjet Growth</span>
+          <span style="font-size:7.5px;font-weight:700;padding:2px 7px;border-radius:99px;background:#FDE68A;color:#78350F">ORN Travel Academy</span>
+          <span style="font-size:7.5px;font-weight:700;padding:2px 7px;border-radius:99px;background:#FDE68A;color:#78350F">Homeworkers</span>
+        </div>
+        <div style="font-size:8.5px;font-weight:700;color:#D97706;text-align:center">Click to view proposed role ↗</div>
+      </div>
+
+    </div>
+
+    <!-- ALIA PROPOSED ROLE MODAL -->
+    <div id="aliaPropModal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.65);z-index:3000;align-items:flex-start;justify-content:center;padding:24px;overflow-y:auto" onclick="if(event.target===this)this.style.display='none'">
+      <div style="background:#fff;border-radius:12px;max-width:720px;width:100%;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.3);margin:auto">
+        <div style="background:linear-gradient(135deg,#D97706,#F59E0B);padding:20px 24px;position:relative">
+          <button onclick="document.getElementById('aliaPropModal').style.display='none'" style="position:absolute;top:14px;right:14px;background:rgba(255,255,255,.2);border:none;color:#fff;width:30px;height:30px;border-radius:50%;cursor:pointer;font-size:15px">✕</button>
+          <div style="font-size:9px;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:rgba(255,255,255,.75);margin-bottom:6px">⭐ PROPOSED ROLE — For Raj Kumar to Review</div>
+          <div style="font-size:22px;font-weight:800;color:#fff;margin-bottom:2px">Alia Taub</div>
+          <div style="font-size:12px;color:rgba(255,255,255,.85);margin-bottom:6px">Chief Training Officer · Reports to Raj Kumar (COO)</div>
+          <div style="display:flex;flex-wrap:wrap;gap:6px">
+            <span style="font-size:8.5px;font-weight:700;padding:2px 10px;border-radius:99px;background:rgba(255,255,255,.2);color:#fff">ORN UK · London</span>
+            <span style="font-size:8.5px;font-weight:700;padding:2px 10px;border-radius:99px;background:rgba(255,255,255,.2);color:#fff">Proposed — Not Yet Confirmed</span>
+          </div>
+        </div>
+        <div style="padding:20px 24px;background:#F8FAFC">
+
+          <div style="background:#fff;border-radius:8px;border:1px solid #E5E7EB;padding:14px 16px;margin-bottom:12px">
+            <div style="font-size:8.5px;font-weight:800;text-transform:uppercase;letter-spacing:.09em;color:#888;margin-bottom:8px">🎯 Proposed Role Purpose</div>
+            <div style="font-size:10.5px;color:#1a1a1a;line-height:1.65;background:#FFFBEB;border-left:3px solid #D97706;padding:8px 12px;border-radius:0 4px 4px 0">A new senior leadership role within the Raj Kumar COO line. Alia Taub would act as Chief Training Officer — responsible for the professional development of ORN's management and commercial team, leading the Skyjet transition and growth programme, and establishing the ORN Travel Academy as a new revenue and talent pipeline initiative.</div>
+          </div>
+
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px">
+
+            <div style="background:#fff;border-radius:8px;border:1px solid #E5E7EB;padding:14px 16px">
+              <div style="font-size:8.5px;font-weight:800;text-transform:uppercase;letter-spacing:.09em;color:#888;margin-bottom:8px">📋 Management &amp; Leadership Training</div>
+              <div style="font-size:10px;color:#1a1a1a;line-height:1.6">
+                <div style="display:flex;gap:7px;margin-bottom:5px"><span style="color:#D97706;font-weight:700">▸</span><span>Design and deliver a structured leadership development programme for all ORN Directors and senior managers</span></div>
+                <div style="display:flex;gap:7px;margin-bottom:5px"><span style="color:#D97706;font-weight:700">▸</span><span>Presentation skills, commercial communication, negotiation and stakeholder management training</span></div>
+                <div style="display:flex;gap:7px;margin-bottom:5px"><span style="color:#D97706;font-weight:700">▸</span><span>Performance management coaching for Team Leaders and Directors across all BUs</span></div>
+                <div style="display:flex;gap:7px;margin-bottom:5px"><span style="color:#D97706;font-weight:700">▸</span><span>Build a training and development calendar for the ORN group</span></div>
+              </div>
+            </div>
+
+            <div style="background:#fff;border-radius:8px;border:1px solid #E5E7EB;padding:14px 16px">
+              <div style="font-size:8.5px;font-weight:800;text-transform:uppercase;letter-spacing:.09em;color:#888;margin-bottom:8px">✈️ Skyjet — Transition &amp; Growth</div>
+              <div style="font-size:10px;color:#1a1a1a;line-height:1.6">
+                <div style="display:flex;gap:7px;margin-bottom:5px"><span style="color:#D97706;font-weight:700">▸</span><span>Lead the operational and commercial transition of Skyjet into the ORN group structure</span></div>
+                <div style="display:flex;gap:7px;margin-bottom:5px"><span style="color:#D97706;font-weight:700">▸</span><span>Develop Skyjet's growth strategy — product, distribution and market expansion</span></div>
+                <div style="display:flex;gap:7px;margin-bottom:5px"><span style="color:#D97706;font-weight:700">▸</span><span>Align Skyjet with ORN commercial standards, booking policies and operational processes</span></div>
+                <div style="display:flex;gap:7px;margin-bottom:5px"><span style="color:#D97706;font-weight:700">▸</span><span>Report Skyjet performance to Raj Kumar monthly</span></div>
+              </div>
+            </div>
+
+          </div>
+
+          <div style="background:#fff;border-radius:8px;border:2px dashed #D97706;padding:14px 16px;margin-bottom:12px">
+            <div style="font-size:8.5px;font-weight:800;text-transform:uppercase;letter-spacing:.09em;color:#D97706;margin-bottom:8px">🎓 PROPOSED — ORN Travel Academy</div>
+            <div style="font-size:10px;color:#1a1a1a;line-height:1.6;margin-bottom:10px">An apprenticeship-led travel agent training scheme under the ORN brand — creating a talent pipeline for ORN while building a commercial network of trained, ORN-certified travel agents who can trade independently or as ORN homeworkers.</div>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+              <div>
+                <div style="font-size:8px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:#888;margin-bottom:5px">Academy Model</div>
+                <div style="display:flex;gap:6px;margin-bottom:4px;font-size:9.5px;color:#1a1a1a"><span style="color:#D97706">▸</span><span>Apprenticeship-led intake — train cohorts of new travel agents under ORN branding</span></div>
+                <div style="display:flex;gap:6px;margin-bottom:4px;font-size:9.5px;color:#1a1a1a"><span style="color:#D97706">▸</span><span>ORN certification awarded on graduation</span></div>
+                <div style="display:flex;gap:6px;margin-bottom:4px;font-size:9.5px;color:#1a1a1a"><span style="color:#D97706">▸</span><span>Graduates feed into the ORN agent network or Homeworkers programme</span></div>
+              </div>
+              <div>
+                <div style="font-size:8px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:#888;margin-bottom:5px">Homeworkers Programme</div>
+                <div style="display:flex;gap:6px;margin-bottom:4px;font-size:9.5px;color:#1a1a1a"><span style="color:#D97706">▸</span><span>Academy graduates can trade as independent ORN homeworkers</span></div>
+                <div style="display:flex;gap:6px;margin-bottom:4px;font-size:9.5px;color:#1a1a1a"><span style="color:#D97706">▸</span><span>Access to ORN product, rates and booking system under ORN umbrella</span></div>
+                <div style="display:flex;gap:6px;margin-bottom:4px;font-size:9.5px;color:#1a1a1a"><span style="color:#D97706">▸</span><span>Commercial model TBC — commission split, branding, support structure</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div style="background:#FEF3C7;border:1px solid #FCD34D;border-radius:8px;padding:12px 14px;text-align:center">
+            <div style="font-size:10px;font-weight:700;color:#78350F">⚠️ This is a proposed role — not yet confirmed. Presented to Raj Kumar for review and discussion.</div>
+            <div style="font-size:9px;color:#92400E;margin-top:4px">All elements subject to Raj's approval · Commercial model, headcount and timeline TBC</div>
+          </div>
+
+        </div>
+      </div>
     </div>
 
     <!-- Connector to all reports -->
