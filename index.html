@@ -1475,6 +1475,7 @@ body{background:#0D1B2A;min-height:100vh;padding:24px 20px 48px;font-family:'Plu
 <style>
 .comm360-wrap { display:block; font-family:'Plus Jakarta Sans',sans-serif; }
 .comm360-wrap *, .comm360-wrap *::before, .comm360-wrap *::after { box-sizing:border-box; }
+.comm-tab-nav { background:#1a1a1a; display:flex; flex-wrap:wrap; padding:0 16px; border-bottom:1px solid rgba(255,255,255,.1); }
 
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
@@ -1667,7 +1668,7 @@ body{background:#0D1B2A;min-height:100vh;padding:24px 20px 48px;color:#1a1a1a}
   </div>
 </div>
 
-<div class="tab-nav">
+<div class="comm-tab-nav">
   <button class="comm-tab-btn active" onclick="showTab('commercial',this)">Commercial 360</button>
 </div>
 
@@ -1920,27 +1921,220 @@ body{background:#0D1B2A;min-height:100vh;padding:24px 20px 48px;color:#1a1a1a}
       <!-- ORN Transport — Adonis -->
       <div style="display:flex;flex-direction:column;align-items:center">
         <div class="vline" style="height:16px"></div>
-        <div class="dmc-card" style="border-top:3px solid #065F46;width:100%;height:100%">
+        <div class="dmc-card" style="border-top:3px solid #065F46;width:100%">
           <div class="dmc-office-label" style="color:#065F46">ORN Transport — Global Fleet &amp; Ground Operations</div>
           <div class="dmc-location" style="font-size:18px">ORN Transport</div>
           <div class="dmc-divider"></div>
-          <div>
-            <div style="font-size:7.5px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:#888;margin-bottom:3px">CEO Transport · Reports to Raj Kumar (COO)</div>
-            <div style="font-size:14px;font-weight:800;color:#1a1a1a;margin-bottom:2px">Adonis Iliopoulos</div>
-            <div style="font-size:9px;color:#666;margin-bottom:8px">📍 ORN UK · London</div>
-            <div style="font-size:9px;color:#333;line-height:1.55;margin-bottom:8px">Full management and commercial responsibility for all ORN transportation — European coach fleet, airport transfers, private chauffeur, group ground logistics and driver operations globally.</div>
-            <div style="display:flex;flex-wrap:wrap;gap:3px;margin-bottom:10px">
-              <span style="font-size:7.5px;font-weight:600;padding:1px 6px;border-radius:99px;background:#F0FFF4;color:#14532D;border:1px solid #86EFAC">Coach Fleet</span>
-              <span style="font-size:7.5px;font-weight:600;padding:1px 6px;border-radius:99px;background:#F0FFF4;color:#14532D;border:1px solid #86EFAC">Airport Transfers</span>
-              <span style="font-size:7.5px;font-weight:600;padding:1px 6px;border-radius:99px;background:#F0FFF4;color:#14532D;border:1px solid #86EFAC">Private Chauffeur</span>
-              <span style="font-size:7.5px;font-weight:600;padding:1px 6px;border-radius:99px;background:#F0FFF4;color:#14532D;border:1px solid #86EFAC">Group Ground Logistics</span>
-              <span style="font-size:7.5px;font-weight:600;padding:1px 6px;border-radius:99px;background:#F0FFF4;color:#14532D;border:1px solid #86EFAC">Driver Operations</span>
+
+          <!-- CEO -->
+          <div style="margin-bottom:10px">
+            <div style="font-size:7.5px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:#888;margin-bottom:2px">CEO Transport · Reports to Raj Kumar (COO)</div>
+            <div style="font-size:14px;font-weight:800;color:#1a1a1a">Adonis Iliopoulos</div>
+            <div style="font-size:9px;color:#666">📍 ORN UK · 17 Hanover Square, London</div>
+          </div>
+
+          <!-- Fleet Stats -->
+          <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin-bottom:10px">
+            <div style="background:#065F46;border-radius:6px;padding:7px 5px;text-align:center">
+              <div style="font-size:14px;font-weight:800;color:#fff">96+</div>
+              <div style="font-size:7px;font-weight:600;color:rgba(255,255,255,.7);text-transform:uppercase;letter-spacing:.05em">Total Fleet</div>
             </div>
-            <div style="background:#F0FFF4;border:1px solid #86EFAC;border-radius:6px;padding:8px 10px;font-size:9px;color:#14532D;line-height:1.5;margin-bottom:8px">
-              <strong>Responsibilities:</strong> Owns all transport contracts with preferred European coach operators · Manages private transfer and airport transfer operations for GIT, MICE &amp; FIT · Oversees driver compliance, fleet maintenance and safety standards · Reports transport costs and performance to Raj Kumar monthly · Coordinates with BU Ops teams on ground logistics
+            <div style="background:#065F46;border-radius:6px;padding:7px 5px;text-align:center">
+              <div style="font-size:14px;font-weight:800;color:#fff">30+</div>
+              <div style="font-size:7px;font-weight:600;color:rgba(255,255,255,.7);text-transform:uppercase;letter-spacing:.05em">Coaches</div>
+            </div>
+            <div style="background:#065F46;border-radius:6px;padding:7px 5px;text-align:center">
+              <div style="font-size:14px;font-weight:800;color:#fff">65+</div>
+              <div style="font-size:7px;font-weight:600;color:rgba(255,255,255,.7);text-transform:uppercase;letter-spacing:.05em">Transfer Vans</div>
+            </div>
+            <div style="background:#065F46;border-radius:6px;padding:7px 5px;text-align:center">
+              <div style="font-size:14px;font-weight:800;color:#fff">ISO</div>
+              <div style="font-size:7px;font-weight:600;color:rgba(255,255,255,.7);text-transform:uppercase;letter-spacing:.05em">27001 Cert</div>
             </div>
           </div>
-          <div class="dmc-click" style="color:#065F46">ORN Transport — Reports directly to Raj Kumar ↗</div>
+
+          <!-- Touring Coach Fleet -->
+          <div style="font-size:8px;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:#065F46;margin-bottom:6px">🚌 Touring Coach Fleet — 30+ Vehicles</div>
+          <table style="width:100%;border-collapse:collapse;font-size:8.5px;margin-bottom:10px">
+            <thead>
+              <tr style="background:#F0FFF4;border-bottom:1.5px solid #86EFAC">
+                <th style="text-align:left;padding:4px 6px;color:#14532D;font-weight:700">Vehicle</th>
+                <th style="text-align:center;padding:4px 4px;color:#14532D;font-weight:700">Units</th>
+                <th style="text-align:center;padding:4px 4px;color:#14532D;font-weight:700">Pax</th>
+                <th style="text-align:center;padding:4px 4px;color:#14532D;font-weight:700">Vintage</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr style="border-bottom:1px solid #E5E7EB;background:#fff">
+                <td style="padding:4px 6px;font-weight:700;color:#1a1a1a">Higer Scania Touring HD <span style="font-size:7px;font-weight:600;padding:1px 5px;border-radius:99px;background:#065F46;color:#fff">FLEET LEADER</span></td>
+                <td style="text-align:center;padding:4px;color:#065F46;font-weight:700">14</td>
+                <td style="text-align:center;padding:4px;color:#555">50</td>
+                <td style="text-align:center;padding:4px;color:#555">2025–26</td>
+              </tr>
+              <tr style="border-bottom:1px solid #E5E7EB;background:#F8FAFC">
+                <td style="padding:4px 6px;font-weight:600;color:#1a1a1a">Neoplan Tourliner</td>
+                <td style="text-align:center;padding:4px;color:#065F46;font-weight:700">4</td>
+                <td style="text-align:center;padding:4px;color:#555">49–57</td>
+                <td style="text-align:center;padding:4px;color:#555">2026</td>
+              </tr>
+              <tr style="border-bottom:1px solid #E5E7EB;background:#fff">
+                <td style="padding:4px 6px;font-weight:600;color:#1a1a1a">Mercedes-Benz Tourismo RHD</td>
+                <td style="text-align:center;padding:4px;color:#065F46;font-weight:700">4</td>
+                <td style="text-align:center;padding:4px;color:#555">19–51</td>
+                <td style="text-align:center;padding:4px;color:#555">2023–25</td>
+              </tr>
+              <tr style="border-bottom:1px solid #E5E7EB;background:#F8FAFC">
+                <td style="padding:4px 6px;font-weight:600;color:#1a1a1a">Temsa 2024 Fleet</td>
+                <td style="text-align:center;padding:4px;color:#065F46;font-weight:700">5</td>
+                <td style="text-align:center;padding:4px;color:#555">50–60</td>
+                <td style="text-align:center;padding:4px;color:#555">2024</td>
+              </tr>
+              <tr style="border-bottom:1px solid #E5E7EB;background:#fff">
+                <td style="padding:4px 6px;font-weight:600;color:#1a1a1a">MAN Lions Coach L</td>
+                <td style="text-align:center;padding:4px;color:#065F46;font-weight:700">3</td>
+                <td style="text-align:center;padding:4px;color:#555">50–51</td>
+                <td style="text-align:center;padding:4px;color:#555">2014–16</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <!-- Private Transfer Fleet -->
+          <div style="font-size:8px;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:#1E40AF;margin-bottom:6px">🚐 Private Transfer Fleet — 65+ Vehicles · Mercedes-Benz Exclusively</div>
+          <table style="width:100%;border-collapse:collapse;font-size:8.5px;margin-bottom:10px">
+            <thead>
+              <tr style="background:#EFF6FF;border-bottom:1.5px solid #BFDBFE">
+                <th style="text-align:left;padding:4px 6px;color:#1E40AF;font-weight:700">Vehicle</th>
+                <th style="text-align:center;padding:4px 4px;color:#1E40AF;font-weight:700">Units</th>
+                <th style="text-align:center;padding:4px 4px;color:#1E40AF;font-weight:700">Pax</th>
+                <th style="text-align:left;padding:4px 6px;color:#1E40AF;font-weight:700">Use Case</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr style="border-bottom:1px solid #E5E7EB;background:#fff">
+                <td style="padding:4px 6px;font-weight:700;color:#1a1a1a">Mercedes-Benz V-Klasse Long</td>
+                <td style="text-align:center;padding:4px;color:#1E40AF;font-weight:700">35+</td>
+                <td style="text-align:center;padding:4px;color:#555">7</td>
+                <td style="padding:4px 6px;color:#555">FIT · Airport · VIP</td>
+              </tr>
+              <tr style="border-bottom:1px solid #E5E7EB;background:#F8FAFC">
+                <td style="padding:4px 6px;font-weight:600;color:#1a1a1a">Mercedes-Benz V-Klasse Style</td>
+                <td style="text-align:center;padding:4px;color:#1E40AF;font-weight:700">5+</td>
+                <td style="text-align:center;padding:4px;color:#555">6</td>
+                <td style="padding:4px 6px;color:#555">VIP · Luxury FIT</td>
+              </tr>
+              <tr style="border-bottom:1px solid #E5E7EB;background:#fff">
+                <td style="padding:4px 6px;font-weight:600;color:#1a1a1a">Mercedes-Benz Vito Tourer</td>
+                <td style="text-align:center;padding:4px;color:#1E40AF;font-weight:700">8</td>
+                <td style="text-align:center;padding:4px;color:#555">9</td>
+                <td style="padding:4px 6px;color:#555">Groups · Shuttles</td>
+              </tr>
+              <tr style="background:#F8FAFC">
+                <td style="padding:4px 6px;font-weight:600;color:#1a1a1a">Mercedes-Benz Vito Standard</td>
+                <td style="text-align:center;padding:4px;color:#1E40AF;font-weight:700">5+</td>
+                <td style="text-align:center;padding:4px;color:#555">9</td>
+                <td style="padding:4px 6px;color:#555">Transfers · Groups</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <!-- 6 Services -->
+          <div style="font-size:8px;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:#888;margin-bottom:6px">Core Service Streams</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-bottom:10px">
+            <div style="background:#F8FAFC;border:1px solid #E5E7EB;border-radius:5px;padding:5px 7px;font-size:8.5px"><strong>01</strong> Group Coach Touring</div>
+            <div style="background:#F8FAFC;border:1px solid #E5E7EB;border-radius:5px;padding:5px 7px;font-size:8.5px"><strong>04</strong> DMC Allocation Contracts</div>
+            <div style="background:#F8FAFC;border:1px solid #E5E7EB;border-radius:5px;padding:5px 7px;font-size:8.5px"><strong>02</strong> Private Transfer &amp; VIP</div>
+            <div style="background:#F8FAFC;border:1px solid #E5E7EB;border-radius:5px;padding:5px 7px;font-size:8.5px"><strong>05</strong> Airport &amp; Port Shuttles</div>
+            <div style="background:#F8FAFC;border:1px solid #E5E7EB;border-radius:5px;padding:5px 7px;font-size:8.5px"><strong>03</strong> MICE &amp; Events Transport</div>
+            <div style="background:#F8FAFC;border:1px solid #E5E7EB;border-radius:5px;padding:5px 7px;font-size:8.5px"><strong>06</strong> Seat-in-Coach Programmes</div>
+          </div>
+
+          <!-- Coverage -->
+          <div style="background:#F0FFF4;border:1px solid #86EFAC;border-radius:6px;padding:8px 10px;font-size:8.5px;color:#14532D;margin-bottom:10px">
+            <strong>Coverage:</strong> Western Europe · Alps &amp; Danube · Mediterranean · Scandinavia · British Isles · Eastern Europe · Adriatic Coast · Cruise Ports
+          </div>
+
+          <button onclick="document.getElementById('adonisModal').style.display='flex'" style="width:100%;font-size:8.5px;font-weight:700;padding:7px 12px;border-radius:6px;background:#065F46;color:#fff;border:none;cursor:pointer">View Adonis Iliopoulos — CEO Transport 360 ↗</button>
+        </div>
+      </div>
+
+      <!-- ADONIS 360 MODAL -->
+      <div id="adonisModal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.65);z-index:3000;align-items:flex-start;justify-content:center;padding:24px;overflow-y:auto" onclick="if(event.target===this)this.style.display='none'">
+        <div style="background:#fff;border-radius:12px;max-width:800px;width:100%;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.3);margin:auto">
+          <div style="background:#065F46;padding:20px 24px;position:relative">
+            <button onclick="document.getElementById('adonisModal').style.display='none'" style="position:absolute;top:14px;right:14px;background:rgba(255,255,255,.2);border:none;color:#fff;width:30px;height:30px;border-radius:50%;cursor:pointer;font-size:15px">✕</button>
+            <div style="font-size:9px;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:rgba(255,255,255,.7);margin-bottom:5px">ORN Transport · CEO · Reports to Raj Kumar (COO)</div>
+            <div style="font-size:22px;font-weight:800;color:#fff;margin-bottom:2px">Adonis Iliopoulos</div>
+            <div style="font-size:11px;color:rgba(255,255,255,.8);margin-bottom:8px">CEO Transport · 17 Hanover Square, London · 96+ Vehicle Fleet</div>
+            <div style="display:flex;flex-wrap:wrap;gap:6px">
+              <span style="font-size:8.5px;font-weight:700;padding:2px 10px;border-radius:99px;background:rgba(255,255,255,.2);color:#fff">96+ Vehicles</span>
+              <span style="font-size:8.5px;font-weight:700;padding:2px 10px;border-radius:99px;background:rgba(255,255,255,.2);color:#fff">ISO 27001</span>
+              <span style="font-size:8.5px;font-weight:700;padding:2px 10px;border-radius:99px;background:rgba(255,255,255,.2);color:#fff">HCL Group · $60B</span>
+              <span style="font-size:8.5px;font-weight:700;padding:2px 10px;border-radius:99px;background:rgba(255,255,255,.2);color:#fff">8 Coverage Regions</span>
+            </div>
+          </div>
+          <div style="padding:20px 24px;background:#F8FAFC">
+
+            <div style="background:#fff;border-radius:8px;border:1px solid #E5E7EB;padding:14px 16px;margin-bottom:12px">
+              <div style="font-size:8.5px;font-weight:800;text-transform:uppercase;color:#888;margin-bottom:8px">🎯 Role Purpose</div>
+              <div style="font-size:10.5px;color:#1a1a1a;line-height:1.65;background:#F0FFF4;border-left:3px solid #065F46;padding:8px 12px;border-radius:0 4px 4px 0">Adonis Iliopoulos leads ORN's European Transport Division — full management and commercial responsibility for 96+ vehicles across touring coaches and private transfers. Reporting directly to Raj Kumar (COO), he ensures operational excellence, fleet quality, driver standards and commercial performance across all B2B transport contracts.</div>
+            </div>
+
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px">
+              <div style="background:#fff;border-radius:8px;border:1px solid #E5E7EB;padding:14px 16px">
+                <div style="font-size:8.5px;font-weight:800;text-transform:uppercase;color:#888;margin-bottom:8px">📋 Key Responsibilities</div>
+                <div style="font-size:9.5px;color:#1a1a1a;line-height:1.6">
+                  <div style="display:flex;gap:6px;margin-bottom:4px"><span style="color:#065F46;font-weight:700">▸</span><span>Full P&amp;L accountability for ORN Transport Division</span></div>
+                  <div style="display:flex;gap:6px;margin-bottom:4px"><span style="color:#065F46;font-weight:700">▸</span><span>Manages all coach and transfer fleet contracts — Higer Scania, Neoplan, Mercedes-Benz</span></div>
+                  <div style="display:flex;gap:6px;margin-bottom:4px"><span style="color:#065F46;font-weight:700">▸</span><span>Oversees driver compliance, licensing, safety standards and multilingual training</span></div>
+                  <div style="display:flex;gap:6px;margin-bottom:4px"><span style="color:#065F46;font-weight:700">▸</span><span>Manages B2B trade partner relationships — Tour Operators, DMCs, Corporate, Cruise Lines</span></div>
+                  <div style="display:flex;gap:6px;margin-bottom:4px"><span style="color:#065F46;font-weight:700">▸</span><span>Coordinates with GIT, MICE and FIT Ops Teams on ground logistics for all departures</span></div>
+                  <div style="display:flex;gap:6px;margin-bottom:4px"><span style="color:#065F46;font-weight:700">▸</span><span>Owns driver float process — issue, tracking, 48hr settlement via LERMS</span></div>
+                  <div style="display:flex;gap:6px;margin-bottom:4px"><span style="color:#065F46;font-weight:700">▸</span><span>Reports monthly transport performance and costs to Raj Kumar (COO)</span></div>
+                  <div style="display:flex;gap:6px;margin-bottom:4px"><span style="color:#065F46;font-weight:700">▸</span><span>Fleet refresh strategy — maintains 2024+ vintage across primary fleet</span></div>
+                </div>
+              </div>
+              <div style="background:#fff;border-radius:8px;border:1px solid #E5E7EB;padding:14px 16px">
+                <div style="font-size:8.5px;font-weight:800;text-transform:uppercase;color:#888;margin-bottom:8px">📊 KPIs</div>
+                <div style="display:flex;flex-direction:column;gap:6px">
+                  <div style="background:#F0FFF4;border:1px solid #86EFAC;border-radius:5px;padding:7px 9px"><div style="font-size:9.5px;font-weight:700;color:#14532D">On-time departure rate</div><div style="font-size:8.5px;color:#555">Target: 98%+</div></div>
+                  <div style="background:#F0FFF4;border:1px solid #86EFAC;border-radius:5px;padding:7px 9px"><div style="font-size:9.5px;font-weight:700;color:#14532D">Driver float settlement</div><div style="font-size:8.5px;color:#555">Within 48hrs — 100%</div></div>
+                  <div style="background:#F0FFF4;border:1px solid #86EFAC;border-radius:5px;padding:7px 9px"><div style="font-size:9.5px;font-weight:700;color:#14532D">Fleet utilisation rate</div><div style="font-size:8.5px;color:#555">Peak season target: 85%+</div></div>
+                  <div style="background:#F0FFF4;border:1px solid #86EFAC;border-radius:5px;padding:7px 9px"><div style="font-size:9.5px;font-weight:700;color:#14532D">Transport cost vs budget</div><div style="font-size:8.5px;color:#555">Monthly reporting to COO</div></div>
+                  <div style="background:#F0FFF4;border:1px solid #86EFAC;border-radius:5px;padding:7px 9px"><div style="font-size:9.5px;font-weight:700;color:#14532D">Client satisfaction — B2B</div><div style="font-size:8.5px;color:#555">4.3/5+ from tour operators</div></div>
+                </div>
+              </div>
+            </div>
+
+            <div style="background:#fff;border-radius:8px;border:1px solid #E5E7EB;padding:14px 16px;margin-bottom:12px">
+              <div style="font-size:8.5px;font-weight:800;text-transform:uppercase;color:#888;margin-bottom:10px">🚌 Fleet Under Management</div>
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+                <div>
+                  <div style="font-size:8px;font-weight:800;text-transform:uppercase;color:#065F46;margin-bottom:6px">Touring Coaches — 30+ Vehicles</div>
+                  <table style="width:100%;border-collapse:collapse;font-size:8.5px">
+                    <tr style="background:#F0FFF4"><td style="padding:3px 5px;font-weight:700">Higer Scania HD 2026</td><td style="padding:3px 5px;text-align:right;color:#065F46;font-weight:700">14 units</td></tr>
+                    <tr><td style="padding:3px 5px">Neoplan Tourliner 2026</td><td style="padding:3px 5px;text-align:right;color:#065F46;font-weight:700">4 units</td></tr>
+                    <tr style="background:#F0FFF4"><td style="padding:3px 5px">Mercedes-Benz Tourismo</td><td style="padding:3px 5px;text-align:right;color:#065F46;font-weight:700">4 units</td></tr>
+                    <tr><td style="padding:3px 5px">Temsa 2024 Fleet</td><td style="padding:3px 5px;text-align:right;color:#065F46;font-weight:700">5 units</td></tr>
+                    <tr style="background:#F0FFF4"><td style="padding:3px 5px">MAN Lions Coach L</td><td style="padding:3px 5px;text-align:right;color:#065F46;font-weight:700">3 units</td></tr>
+                  </table>
+                </div>
+                <div>
+                  <div style="font-size:8px;font-weight:800;text-transform:uppercase;color:#1E40AF;margin-bottom:6px">Private Transfer — 65+ Vehicles · MB Only</div>
+                  <table style="width:100%;border-collapse:collapse;font-size:8.5px">
+                    <tr style="background:#EFF6FF"><td style="padding:3px 5px;font-weight:700">V-Klasse Long</td><td style="padding:3px 5px;text-align:right;color:#1E40AF;font-weight:700">35+ units</td></tr>
+                    <tr><td style="padding:3px 5px">V-Klasse Style VIP</td><td style="padding:3px 5px;text-align:right;color:#1E40AF;font-weight:700">5+ units</td></tr>
+                    <tr style="background:#EFF6FF"><td style="padding:3px 5px">Vito Tourer</td><td style="padding:3px 5px;text-align:right;color:#1E40AF;font-weight:700">8 units</td></tr>
+                    <tr><td style="padding:3px 5px">Vito Standard</td><td style="padding:3px 5px;text-align:right;color:#1E40AF;font-weight:700">5+ units</td></tr>
+                  </table>
+                </div>
+              </div>
+            </div>
+
+            <div style="background:#0D1B2A;border-radius:8px;padding:12px 16px;text-align:center">
+              <div style="font-size:9px;font-weight:700;color:rgba(255,255,255,.7);font-style:italic">"Every coach. Every transfer. Every journey — orchestrated to the standard your clients expect and your brand deserves."</div>
+              <div style="font-size:8.5px;color:rgba(255,255,255,.5);margin-top:5px">ORN · 17 Hanover Square, London W1S 1BN · commercial@orn.com · www.orn.com</div>
+            </div>
+          </div>
         </div>
       </div>
 
@@ -2046,9 +2240,6 @@ body{background:#0D1B2A;min-height:100vh;padding:24px 20px 48px;color:#1a1a1a}
 
 </div>
 
-</div><!-- end tab-content-area -->
-
-</div><!-- end page -->
 
 <div class="modal360-ov" id="modal360">
   <div class="modal360-box">
@@ -2208,11 +2399,11 @@ document.addEventListener("DOMContentLoaded", function() {
 // ═══════════════════════════════
 // PRODUCT REQUEST SYSTEM
 // ═══════════════════════════════
-let productRequests = JSON.parse(localStorage.getItem('orn_product_requests') || '[]');
+let productRequests = (function(){try{return JSON.parse(localStorage.getItem('orn_product_requests')||'[]');}catch(e){return[];}})();
 let currentFile = null;
 
 function saveRequests(){
-  localStorage.setItem('orn_product_requests', JSON.stringify(productRequests));
+  try{localStorage.setItem('orn_product_requests', JSON.stringify(productRequests));}catch(e){}
   updateBadge();
   renderRequests();
 }
@@ -3343,11 +3534,11 @@ document.addEventListener("DOMContentLoaded", function() {
 // ═══════════════════════════════
 // PRODUCT REQUEST SYSTEM
 // ═══════════════════════════════
-let comm_productRequests = JSON.parse(localStorage.getItem('orn_product_requests') || '[]');
+let comm_productRequests = (function(){try{return JSON.parse(localStorage.getItem('orn_product_requests')||'[]');}catch(e){return[];}}());
 let comm_currentFile = null;
 
 function saveRequests(){
-  localStorage.setItem('orn_product_requests', JSON.stringify(comm_productRequests));
+  try{localStorage.setItem('orn_product_requests', JSON.stringify(comm_productRequests));}catch(e){}
   updateBadge();
   renderRequests();
 }
